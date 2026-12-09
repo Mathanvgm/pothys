@@ -5,6 +5,7 @@ import { getAllProducts } from '@/data/catalog';
 import { setPendingCartAction } from '@/lib/pendingCart';
 import { attachFlyToCartTracker, triggerFlyToCart } from '@/lib/flyToCart';
 import { useRealtimeStorefront, RealtimeStockPayload } from '@/lib/useRealtime';
+import { assetPath } from '@/lib/assetPath';
 
 export interface CartItem {
   product: NewArrivalProduct;
@@ -120,7 +121,7 @@ const INITIAL_DEFAULT_CART: CartItem[] = [
       price: '₹46,500',
       emi: '₹2,248/mo',
       category: 'KANCHIPURAM SILKS',
-      image: '/assets/images/new-arrivals/crimson-ikat-pure-silk.webp',
+      image: assetPath('/assets/images/new-arrivals/crimson-ikat-pure-silk.webp'),
     },
     quantity: 1,
   },
@@ -135,7 +136,7 @@ const INITIAL_DEFAULT_CART: CartItem[] = [
       price: '₹42,000',
       emi: '₹2,030/mo',
       category: 'KANCHIPURAM SILKS',
-      image: '/assets/images/new-arrivals/emerald-green-kanjivaram.webp',
+      image: assetPath('/assets/images/new-arrivals/emerald-green-kanjivaram.webp'),
     },
     quantity: 1,
   },
@@ -166,7 +167,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       price: typeof product.price === 'number' ? `₹${product.price.toLocaleString('en-IN')}` : product.price,
       salePrice: product.salePrice ? (typeof product.salePrice === 'number' ? `₹${product.salePrice.toLocaleString('en-IN')}` : product.salePrice) : undefined,
       category: (product.category || 'KANCHIPURAM SILKS').toUpperCase(),
-      image: product.image || product.images?.[0] || '/assets/images/new-arrivals/crimson-ikat-pure-silk.webp',
+      image: assetPath(product.image || product.images?.[0] || '/assets/images/new-arrivals/crimson-ikat-pure-silk.webp'),
       description: product.description || '',
       tag: product.tag || 'HANDLOOM SILK',
       badge: product.stock <= 3 && product.stock > 0 ? 'ONLY FEW LEFT' : product.stock === 0 ? 'SOLD OUT' : 'NEW ARRIVAL',

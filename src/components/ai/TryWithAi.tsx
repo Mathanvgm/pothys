@@ -2,6 +2,7 @@
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { assetPath } from '@/lib/assetPath';
 import {
   ArrowLeft,
   Camera,
@@ -26,7 +27,7 @@ export interface TryWithAiProps {
   initialImageIndex?: number;
 }
 
-const FALLBACK_SAREE_IMAGE = '/assets/images/categories/bridal-collection.jpg';
+const FALLBACK_SAREE_IMAGE = assetPath('/assets/images/categories/bridal-collection.jpg');
 
 /**
  * Interactive saree try-on stage matching the minimal Image 2 layout:

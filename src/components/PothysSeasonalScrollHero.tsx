@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef } from 'react';
 import Link from 'next/link';
+import { assetPath } from '@/lib/assetPath';
 
 interface PothysSeasonalScrollHeroProps {
   banners: string[];
@@ -481,7 +482,7 @@ export const PothysSeasonalScrollHero: React.FC<PothysSeasonalScrollHeroProps> =
           >
             <div className="w-[74%] max-w-[120px] px-2 py-1 rounded-sm bg-[#FAF8F5]/95 border border-[#D4AF37]/60 shadow-sm flex items-center justify-center">
               <img
-                src="/images/pothys-logo.png"
+                src={assetPath('/images/pothys-logo.png')}
                 alt="Pothys Heritage"
                 className="w-full h-auto max-h-6 object-contain"
               />
@@ -496,7 +497,7 @@ export const PothysSeasonalScrollHero: React.FC<PothysSeasonalScrollHeroProps> =
         >
           <div className="w-[56%] max-w-[180px] px-3 py-1.5 rounded-sm bg-[#FAF8F5]/95 border border-[#D4AF37]/70 shadow-md flex items-center justify-center">
             <img
-              src="/images/pothys-logo.png"
+              src={assetPath('/images/pothys-logo.png')}
               alt="Pothys Heritage"
               className="w-full h-auto max-h-8 object-contain"
             />

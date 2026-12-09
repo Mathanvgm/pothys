@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { ArrowRight, Sparkles } from 'lucide-react';
+import { assetPath } from '@/lib/assetPath';
 
 export interface SareeIntroProps {
   variant: 'login' | 'welcome' | 'admin' | 'customer';
@@ -292,7 +293,7 @@ export const SareeIntro: React.FC<SareeIntroProps> = ({
             className="absolute inset-0 w-full h-full z-2 overflow-hidden"
           >
             <Image
-              src="/assets/images/categories/bridal-collection.jpg"
+              src={assetPath('/assets/images/categories/bridal-collection.jpg')}
               alt="Authentic Snehalayaa Handwoven Silk Saree Drape"
               fill
               priority
@@ -589,7 +590,7 @@ export const SareeIntro: React.FC<SareeIntroProps> = ({
                   className="absolute inset-0 flex items-center justify-center p-3"
                 >
                   <Image
-                    src="/assets/images/snehalayaa-logo-white.png"
+                    src={assetPath('/assets/images/snehalayaa-logo-white.png')}
                     alt="Snehalayaa Silks"
                     width={220}
                     height={55}

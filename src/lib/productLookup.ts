@@ -1,5 +1,6 @@
 import { getDetailedProduct, getAllProducts, DetailedProduct } from '@/data/catalog';
 import { getAdminStore } from '@/lib/adminData';
+import { assetPath } from '@/lib/assetPath';
 
 /**
  * Looks up a product from the admin store and normalizes it into `DetailedProduct` shape.
@@ -33,12 +34,12 @@ export function getAdminProductAsDetailed(id: string): DetailedProduct | undefin
     price: sellingPrice,
     emi: `₹${emiVal.toLocaleString('en-IN')}/mo`,
     category: p.category.toUpperCase() as any,
-    image: p.images?.[0] || '/assets/images/categories/bridal-collection.jpg',
+    image: assetPath(p.images?.[0] || '/assets/images/categories/bridal-collection.jpg'),
     available: p.stock > 0,
     fullDescription:
       p.description ||
       'Woven with heritage pitlooms by master weavers of Snehalayaa Silks. Every thread carries decades of temple weaving lineage, featuring certified pure silk and ornate zari work.',
-    images: p.images && p.images.length > 0 ? p.images : ['/assets/images/categories/bridal-collection.jpg'],
+    images: p.images && p.images.length > 0 ? p.images.map(assetPath) : [assetPath('/assets/images/categories/bridal-collection.jpg')],
     rawPrice: rawPriceNum,
     originalPrice,
     discount: discountLabel,

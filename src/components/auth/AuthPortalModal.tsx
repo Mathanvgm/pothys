@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { useAuthPortal } from '@/context/AuthPortalContext';
 import { useAuth } from '@/context/AuthContext';
+import { assetPath } from '@/lib/assetPath';
 import { SignInForm } from './SignInForm';
 import { SignUpForm } from './SignUpForm';
 import { AuthBackdrop } from './AuthBackdrop';
@@ -418,8 +419,8 @@ export const AuthPortalModal: React.FC = () => {
                 <div className="absolute inset-0 w-full h-full overflow-hidden">
                   <video
                     ref={videoRef}
-                    src="/assets/snehalayaasilks_2_video.mp4"
-                    poster="/assets/images/categories/bridal-collection.jpg"
+                    src={assetPath('/assets/snehalayaasilks_2_video.mp4')}
+                    poster={assetPath('/assets/images/categories/bridal-collection.jpg')}
                     autoPlay
                     loop
                     muted={!soundEnabled}
@@ -440,7 +441,7 @@ export const AuthPortalModal: React.FC = () => {
                     title="Snehalayaa Silks Home"
                   >
                     <img
-                      src="/assets/images/snehalayaa-logo-white.png"
+                      src={assetPath('/assets/images/snehalayaa-logo-white.png')}
                       alt="Snehalayaa Silks"
                       className="h-6 sm:h-7 md:h-8 lg:h-9 w-auto object-contain drop-shadow-md"
                     />

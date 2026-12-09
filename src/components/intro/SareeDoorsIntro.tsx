@@ -4,6 +4,7 @@ import { useRouter } from 'next/navigation';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
+import { assetPath } from '@/lib/assetPath';
 
 export interface SareeDoorsIntroProps {
   variant: 'login' | 'welcome';
@@ -91,9 +92,9 @@ export const SareeDoorsIntro: React.FC<SareeDoorsIntroProps> = ({
 
       // Pre-decode curtain assets
       const preloadUrls = [
-        '/assets/curtain/curtain-left.jpg',
-        '/assets/curtain/curtain-right.jpg',
-        '/assets/curtain/royal-seal.jpg',
+        assetPath('/assets/curtain/curtain-left.jpg'),
+        assetPath('/assets/curtain/curtain-right.jpg'),
+        assetPath('/assets/curtain/royal-seal.jpg'),
       ];
       preloadUrls.forEach((url) => {
         const img = new window.Image();
@@ -278,7 +279,7 @@ export const SareeDoorsIntro: React.FC<SareeDoorsIntroProps> = ({
           className="relative w-[50.5vw] h-full shadow-[30px_0_70px_rgba(0,0,0,0.95)] overflow-hidden border-r-2 border-[#DFBD4F]"
         >
           <img
-            src="/assets/curtain/curtain-left.jpg"
+            src={assetPath('/assets/curtain/curtain-left.jpg')}
             alt="Left Saree Curtain"
             className="absolute inset-0 w-full h-full object-cover object-right select-none"
           />
@@ -302,7 +303,7 @@ export const SareeDoorsIntro: React.FC<SareeDoorsIntroProps> = ({
           className="relative w-[50.5vw] -ml-[1vw] h-full shadow-[-30px_0_70px_rgba(0,0,0,0.95)] overflow-hidden border-l-2 border-[#DFBD4F]"
         >
           <img
-            src="/assets/curtain/curtain-right.jpg"
+            src={assetPath('/assets/curtain/curtain-right.jpg')}
             alt="Right Saree Curtain"
             className="absolute inset-0 w-full h-full object-cover object-left select-none"
           />
@@ -334,7 +335,7 @@ export const SareeDoorsIntro: React.FC<SareeDoorsIntroProps> = ({
           <div className="relative w-36 h-36 sm:w-44 sm:h-44 md:w-48 md:h-48 rounded-full p-1.5 bg-gradient-to-b from-[#FFF2B2] via-[#DFBD4F] to-[#7A5A18] shadow-[0_25px_60px_rgba(0,0,0,0.95),0_0_50px_rgba(223,189,79,0.5)]">
             <div className="w-full h-full rounded-full overflow-hidden bg-[#24040A] relative flex items-center justify-center border-2 border-[#DFBD4F]">
               <img
-                src="/assets/curtain/royal-seal.jpg"
+                src={assetPath('/assets/curtain/royal-seal.jpg')}
                 alt="Snehalayaa Royal Seal"
                 className="w-full h-full object-cover scale-[1.08] select-none"
               />
@@ -433,7 +434,7 @@ export const SareeDoorsIntro: React.FC<SareeDoorsIntroProps> = ({
             className="relative w-[50.2vw] h-full overflow-hidden border-r border-[#DFBD4F]/90 shadow-[inset_-16px_0_35px_rgba(0,0,0,0.7)]"
           >
             <img
-              src="/assets/curtain/curtain-left.jpg"
+              src={assetPath('/assets/curtain/curtain-left.jpg')}
               alt="Left Saree Panel"
               className="absolute inset-0 w-full h-full object-cover object-right select-none"
             />
@@ -458,7 +459,7 @@ export const SareeDoorsIntro: React.FC<SareeDoorsIntroProps> = ({
             className="relative w-[50.2vw] -ml-[0.4vw] h-full overflow-hidden border-l border-[#DFBD4F]/90 shadow-[inset_16px_0_35px_rgba(0,0,0,0.7)]"
           >
             <img
-              src="/assets/curtain/curtain-right.jpg"
+              src={assetPath('/assets/curtain/curtain-right.jpg')}
               alt="Right Saree Panel"
               className="absolute inset-0 w-full h-full object-cover object-left select-none"
             />
@@ -544,7 +545,7 @@ export const SareeDoorsIntro: React.FC<SareeDoorsIntroProps> = ({
           >
             <div className="w-full h-full rounded-full overflow-hidden bg-[#24040A] relative flex items-center justify-center border-2 border-[#DFBD4F]">
               <img
-                src="/assets/curtain/royal-seal.jpg"
+                src={assetPath('/assets/curtain/royal-seal.jpg')}
                 alt="Snehalayaa Royal Seal"
                 className="w-full h-full object-cover scale-[1.08] select-none"
               />

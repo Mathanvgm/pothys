@@ -13,6 +13,9 @@ const nextConfig: NextConfig = {
         basePath: '/pothys',
         trailingSlash: true,
         pageExtensions: ['tsx', 'jsx'],
+        env: {
+          NEXT_PUBLIC_BASE_PATH: '/pothys',
+        },
       }
     : {}),
   images: {

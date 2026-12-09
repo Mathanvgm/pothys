@@ -2,6 +2,7 @@
 
 import React, { useState, useMemo, useEffect } from 'react';
 import Link from 'next/link';
+import { assetPath } from '@/lib/assetPath';
 import { usePathname } from 'next/navigation';
 import {
   Search,
@@ -196,7 +197,7 @@ export const Header: React.FC = () => {
             </button>
             <Link href="/" className="flex items-center shrink-0" aria-label="Pothys Home">
               <img
-                src="/images/pothys-logo.png"
+                src={assetPath('/images/pothys-logo.png')}
                 alt="POTHYS"
                 className="h-7 sm:h-8 w-auto object-contain"
               />
@@ -415,7 +416,7 @@ export const Header: React.FC = () => {
               className="w-80 max-w-[88vw] h-full bg-[#FAF8F5] p-5 flex flex-col gap-4 overflow-y-auto"
             >
               <div className="flex items-center justify-between border-b border-[#E6DFD3] pb-4">
-                <img src="/images/pothys-logo.png" alt="POTHYS" className="h-7 w-auto" />
+                <img src={assetPath('/images/pothys-logo.png')} alt="POTHYS" className="h-7 w-auto" />
                 <button type="button" onClick={() => setMobileOpen(false)} aria-label="Close menu">
                   <X className="w-5 h-5" />
                 </button>

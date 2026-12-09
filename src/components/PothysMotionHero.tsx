@@ -10,6 +10,7 @@ import {
   Eye,
 } from 'lucide-react';
 import { getAllProducts } from '@/data/catalog';
+import { assetPath } from '@/lib/assetPath';
 import { useStore } from '@/context/StoreContext';
 import type { NewArrivalProduct } from '@/data/content';
 
@@ -102,7 +103,7 @@ export const PothysMotionHero: React.FC = () => {
       {/* Atmospheric Flagship Backdrop + Woven Gold Ambient Glow */}
       <div aria-hidden="true" className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
         <m.img
-          src="/images/pothys-store-entrance.jpg"
+          src={assetPath('/images/pothys-store-entrance.jpg')}
           alt=""
           initial={{ scale: 1.08 }}
           animate={{ scale: 1.02 }}
