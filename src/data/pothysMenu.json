@@ -1,0 +1,701 @@
+[
+  {
+    "label": "Pure Silk",
+    "href": "/collections/pure-silk-sarees",
+    "groups": [
+      {
+        "title": "Shop By Brand",
+        "href": "/collections/brands",
+        "links": [
+          {
+            "label": "Samudrika Pattu",
+            "href": "/collections/samudrika-pattu"
+          },
+          {
+            "label": "Parampara Pattu",
+            "href": "/collections/parampara-pattu-silk-sarees"
+          },
+          {
+            "label": "Vastrakala Pattu",
+            "href": "/collections/vastrakala-silk-sarees"
+          },
+          {
+            "label": "Vasundhara Pattu",
+            "href": "/collections/vasundhara-pattu-silk-sarees"
+          },
+          {
+            "label": "Vasundhara Lite-Silk Mix",
+            "href": "/collections/vasundhara-lite-silk-mix-sarees"
+          },
+          {
+            "label": "Mayuri Menpattu - Soft Silk",
+            "href": "/collections/mayuri-menpattu-soft-silk-sarees"
+          },
+          {
+            "label": "Mayuri Lite - Silk Mix",
+            "href": "/collections/mayuri-lite-silk-mix"
+          },
+          {
+            "label": "Pothys Pure Silk | Under ₹ 10K",
+            "href": "/collections/pure-silk-under-10k"
+          },
+          {
+            "label": "Pothys Pure Silk | ₹ 10K to ₹ 15K",
+            "href": "/collections/pure-silk-10k-to-15k"
+          },
+          {
+            "label": "Pothys Pure Silk | ₹ 15K to ₹ 20K",
+            "href": "/collections/pure-silk-15k-to-20k"
+          },
+          {
+            "label": "Pothys Pure Silk | ₹ 20K to ₹ 25K",
+            "href": "/collections/pure-silk-20k-to-25k"
+          },
+          {
+            "label": "Pothys Pure Silk | Above ₹ 25K",
+            "href": "/collections/pure-silk-above-25k"
+          }
+        ]
+      },
+      {
+        "title": "Shop Kanchipuram silks",
+        "href": "/collections/kancheepuram-silk-sarees",
+        "links": [
+          {
+            "label": "Kanchipuram Checks",
+            "href": "/collections/kancheepuram-checks"
+          },
+          {
+            "label": "Kanchipuram Designer",
+            "href": "/collections/kancheepuram-designer-silk-sarees"
+          },
+          {
+            "label": "Kanchipuram Chettinad",
+            "href": "/collections/kanchipuram-chettinad"
+          },
+          {
+            "label": "Kanchipuram Plain And Butta",
+            "href": "/collections/kancheepuram-plain-butta-silk-sarees"
+          },
+          {
+            "label": "Kanchipuram Silk Without Blouse",
+            "href": "/collections/kancheepuram-silk-sarees-without-blouse"
+          },
+          {
+            "label": "Kanchipuram Tissue",
+            "href": "/collections/kanchipuram-tissue"
+          },
+          {
+            "label": "Kanchipuram Thread Border",
+            "href": "/collections/kanjivaram-thread-border-silk-sarees"
+          },
+          {
+            "label": "Kanchipuram Wedding Silks",
+            "href": "/collections/kanjivaram-wedding-silks"
+          },
+          {
+            "label": "Kanchipuram Silk | Under ₹ 10K",
+            "href": "/collections/kancheepuram-silk-under-10k"
+          },
+          {
+            "label": "Kanchipuram Silk | ₹ 10K to ₹ 15K",
+            "href": "/collections/kancheepuram-silk-10k-to-15k"
+          },
+          {
+            "label": "Kanchipuram Silk | ₹ 15K to ₹ 20K",
+            "href": "/collections/kancheepuram-silk-15k-to-20k"
+          },
+          {
+            "label": "Kanchipuram Silk | ₹ 20K to ₹ 25K",
+            "href": "/collections/kancheepuram-silk-20k-to-25k"
+          },
+          {
+            "label": "Kanchipuram Silk | Above ₹ 25K",
+            "href": "/collections/kancheepuram-silk-above-25k"
+          }
+        ]
+      },
+      {
+        "title": "Shop silk sarees",
+        "href": "/collections/silk-sarees",
+        "links": [
+          {
+            "label": "Banarasi Silk",
+            "href": "/collections/banarasi-silk-sarees"
+          },
+          {
+            "label": "Bandhani",
+            "href": "/collections/bandhani-sarees"
+          },
+          {
+            "label": "Bangalore Silk",
+            "href": "/collections/bangalore-silk"
+          },
+          {
+            "label": "Dupion",
+            "href": "/collections/champa-dupion-silk-sarees"
+          },
+          {
+            "label": "Dola Silk",
+            "href": "/collections/dola-silk"
+          },
+          {
+            "label": "Gadwal",
+            "href": "/collections/gadwal-sarees"
+          },
+          {
+            "label": "Pochampally",
+            "href": "/collections/pochampally"
+          },
+          {
+            "label": "Kalamkari",
+            "href": "/collections/kalamkari-sarees"
+          },
+          {
+            "label": "Mysore Silk",
+            "href": "/collections/mysore-silk"
+          },
+          {
+            "label": "Nine and Ten Yards",
+            "href": "/collections/nine-and-ten-yards"
+          },
+          {
+            "label": "Organza and Kora",
+            "href": "/collections/kora-organza-sarees"
+          },
+          {
+            "label": "Printed Silk",
+            "href": "/collections/printed-silk-sarees"
+          },
+          {
+            "label": "Silk Cotton",
+            "href": "/collections/silk-cotton"
+          },
+          {
+            "label": "Tussar",
+            "href": "/collections/champa-tussar-silk-sarees"
+          },
+          {
+            "label": "Uppada",
+            "href": "/collections/uppada-silk-sarees"
+          },
+          {
+            "label": "Venkatagiri Silk",
+            "href": "/collections/venkatagiri-sarees"
+          },
+          {
+            "label": "Physical Gift Cards",
+            "href": "/products/pothys-physical-gift-card"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Semi Silk",
+    "href": "/collections/semi-silk-sarees",
+    "groups": [
+      {
+        "title": "Shop semi silk sarees",
+        "href": "/collections/semi-silk-sarees",
+        "links": [
+          {
+            "label": "Assam Silk",
+            "href": "/collections/assam-silk-sarees"
+          },
+          {
+            "label": "Arani Gift Sarees",
+            "href": "/collections/arani-gift-sarees"
+          },
+          {
+            "label": "Art Mysore Silk",
+            "href": "/collections/art-mysore-silk-sarees"
+          },
+          {
+            "label": "Budget Silk Sarees",
+            "href": "/collections/budget-silk-sarees"
+          },
+          {
+            "label": "Butter Silk Sarees",
+            "href": "/collections/butter-silk-sarees"
+          },
+          {
+            "label": "Banana pith",
+            "href": "/collections/banana-pith"
+          },
+          {
+            "label": "Gajji Silk",
+            "href": "/collections/gajji-silk"
+          },
+          {
+            "label": "Semi Soft Silk",
+            "href": "/collections/semi-soft-silk"
+          },
+          {
+            "label": "Semi organza",
+            "href": "/collections/semi-banaras-organza-sarees"
+          },
+          {
+            "label": "Semi Patola Silk",
+            "href": "/collections/semi-patola-silk-sarees"
+          },
+          {
+            "label": "Silk Sarees | Below ₹500",
+            "href": "/collections/silk-sarees-below-500"
+          },
+          {
+            "label": "Silk Sarees | Under ₹2000",
+            "href": "/collections/silk-sarees-under-2000"
+          },
+          {
+            "label": "Physical Gift Cards",
+            "href": "/products/pothys-physical-gift-card"
+          }
+        ]
+      },
+      {
+        "title": "Shop semi banaras",
+        "href": "/collections/semi-banaras-sarees",
+        "links": [
+          {
+            "label": "Semi banaras chiffon",
+            "href": "/collections/semi-banaras-chiffon-sarees"
+          },
+          {
+            "label": "Semi banaras crepe",
+            "href": "/collections/semi-banaras-crepe-sarees"
+          },
+          {
+            "label": "Semi banaras dupion",
+            "href": "/collections/semi-banaras-dupion-sarees"
+          },
+          {
+            "label": "Semi banaras dola",
+            "href": "/collections/semi-banaras-dola-sarees"
+          },
+          {
+            "label": "Semi banaras jute",
+            "href": "/collections/semi-banaras-jute-sarees"
+          },
+          {
+            "label": "Semi banaras linen",
+            "href": "/collections/semi-banaras-linen-sarees"
+          },
+          {
+            "label": "Semi Banaras Printed",
+            "href": "/collections/semi-banaras-printed-sarees"
+          },
+          {
+            "label": "Semi banaras paithani",
+            "href": "/collections/semi-banaras-paithani-sarees"
+          },
+          {
+            "label": "Semi banaras tissue",
+            "href": "/collections/semi-banaras-tissue-sarees"
+          },
+          {
+            "label": "Semi banaras tussar",
+            "href": "/collections/semi-banaras-tussar-sarees"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Cotton Saree",
+    "href": "/collections/cotton-sarees",
+    "groups": [
+      {
+        "title": "Shop cotton sarees",
+        "href": "/collections/cotton-sarees",
+        "links": [
+          {
+            "label": "Andhra Cotton",
+            "href": "/collections/andhra-cotton-sarees"
+          },
+          {
+            "label": "Bengal cotton",
+            "href": "/collections/bengal-cotton"
+          },
+          {
+            "label": "Chanderi cotton",
+            "href": "/collections/chanderi-cotton"
+          },
+          {
+            "label": "Chettinad cotton",
+            "href": "/collections/chettinad-cotton"
+          },
+          {
+            "label": "Chikankari cotton",
+            "href": "/collections/chikankari-cotton-sarees"
+          },
+          {
+            "label": "Chirala cotton",
+            "href": "/collections/chirala-cotton-sarees"
+          },
+          {
+            "label": "Coimbatore cotton",
+            "href": "/collections/coimbatore-cotton"
+          },
+          {
+            "label": "Ikkat cotton",
+            "href": "/collections/ikkat-cotton-sarees"
+          },
+          {
+            "label": "Jute cotton",
+            "href": "/collections/jute-cotton-sarees"
+          },
+          {
+            "label": "Kalamkari cotton",
+            "href": "/collections/kalamkari-cotton"
+          },
+          {
+            "label": "Kalyani cotton",
+            "href": "/collections/kalyani-cotton"
+          },
+          {
+            "label": "Kanchi cotton",
+            "href": "/collections/kanchipuram-cotton-sarees"
+          },
+          {
+            "label": "Kerala Sarees",
+            "href": "/collections/kerala-sarees"
+          },
+          {
+            "label": "Khadi Cotton",
+            "href": "/collections/khadi-cotton"
+          },
+          {
+            "label": "Kota cotton",
+            "href": "/collections/kota-cotton"
+          },
+          {
+            "label": "Linen cotton",
+            "href": "/collections/linen-cotton"
+          },
+          {
+            "label": "Maheshwari Cotton",
+            "href": "/collections/maheshwari-cotton-sarees"
+          },
+          {
+            "label": "Mangalgiri cotton",
+            "href": "/collections/mangalagiri-cotton-sarees"
+          },
+          {
+            "label": "Mul mul cotton",
+            "href": "/collections/mul-mul-cotton"
+          },
+          {
+            "label": "Narayanapet cotton",
+            "href": "/collections/narayanapet-cotton"
+          },
+          {
+            "label": "Nine yards cotton",
+            "href": "/collections/nine-yards-cotton"
+          },
+          {
+            "label": "Polycotton",
+            "href": "/collections/polycotton-sarees"
+          },
+          {
+            "label": "Semisilk cotton",
+            "href": "/collections/semi-silk-cotton-sarees"
+          },
+          {
+            "label": "Sungudi Cotton",
+            "href": "/collections/sungudi-cotton"
+          },
+          {
+            "label": "Venkatagiri cotton",
+            "href": "/collections/venkatagiri-cotton-sarees"
+          },
+          {
+            "label": "Cotton Sarees | ₹ 500 to ₹ 1000",
+            "href": "/collections/cotton-sarees-500-to-1000"
+          },
+          {
+            "label": "Cotton Sarees | Above ₹ 1000",
+            "href": "/collections/cotton-sarees-above-1000"
+          }
+        ]
+      },
+      {
+        "title": "Shop Designer Sarees",
+        "href": "/collections/shop-designer-sarees",
+        "links": [
+          {
+            "label": "Designer Sarees",
+            "href": "/collections/designer-sarees"
+          },
+          {
+            "label": "Mushru Silk",
+            "href": "/collections/mushru-silk-sarees"
+          },
+          {
+            "label": "Masakali Sarees",
+            "href": "/collections/masakali-sarees"
+          },
+          {
+            "label": "Designer Sarees | Below ₹ 1000",
+            "href": "/collections/designer-sarees-below-1000"
+          },
+          {
+            "label": "Designer Sarees | Above ₹ 1000",
+            "href": "/collections/designer-sarees-above-1000"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Pillars of Pothys",
+    "href": "/collections/pillars-of-pothys",
+    "groups": [
+      {
+        "title": "Shop All Pillar Of Pothys Sarees",
+        "href": "/collections/pillars-of-pothys",
+        "links": [
+          {
+            "label": "Pillars Of Pothys Silk",
+            "href": "/collections/pillars-of-pothys-silk"
+          },
+          {
+            "label": "Pillars Of Pothys Sarees: 20% OFF!",
+            "href": "/collections/pop-20-discount"
+          },
+          {
+            "label": "Dress Material Below Rs.1000",
+            "href": "/collections/dress-material-below-1000"
+          },
+          {
+            "label": "Dress Material Above Rs.1000",
+            "href": "/collections/dress-material-above-1000"
+          },
+          {
+            "label": "Half Sarees Below Rs.3000",
+            "href": "/collections/half-sarees-below-5000"
+          },
+          {
+            "label": "Sarees Below Rs.500",
+            "href": "/collections/sarees-below-500-rs"
+          },
+          {
+            "label": "Sarees Between Rs.500 - Rs.1000",
+            "href": "/collections/sarees-between-500-1000"
+          },
+          {
+            "label": "Sarees Between Rs.1000 - Rs.2000",
+            "href": "/collections/sarees-above-1000-to-2000"
+          },
+          {
+            "label": "Sarees Above Rs.2000",
+            "href": "/collections/sarees-above-2000"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Daughters of Pothys",
+    "href": "/collections/daughters-of-pothys",
+    "groups": [
+      {
+        "title": "Shop All Daughters Of Pothys Sarees",
+        "href": "/collections/daughters-of-pothys",
+        "links": [
+          {
+            "label": "Sarees | Below ₹2500",
+            "href": "/collections/sarees-below-2500"
+          },
+          {
+            "label": "Sarees | Below ₹5000",
+            "href": "/collections/sarees-below-5000"
+          },
+          {
+            "label": "Sarees | Above ₹5000",
+            "href": "/collections/sarees-above-5000"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Bros of Pothys",
+    "href": "/collections/bros-of-pothys",
+    "groups": [
+      {
+        "title": "Shop All Bros Of Pothys",
+        "href": "/collections/bros-of-pothys",
+        "links": [
+          {
+            "label": "Shirts",
+            "href": "https://www.pothys.com/collections/casual-shirts"
+          },
+          {
+            "label": "T-Shirts",
+            "href": "https://www.pothys.com/collections/t-shirts"
+          },
+          {
+            "label": "Trousers",
+            "href": "/collections/trousers"
+          }
+        ]
+      },
+      {
+        "title": "Shop All Mens wear",
+        "href": "/collections/mens-wear",
+        "links": [
+          {
+            "label": "Cotton Shirt and Dhoti Combo",
+            "href": "/collections/cotton-shirt-and-dhoti-combo"
+          },
+          {
+            "label": "Tissue Shirt and Dhoti Combo",
+            "href": "/collections/tissue-shirt-dhoti-combo"
+          },
+          {
+            "label": "Father and Son Combo",
+            "href": "/collections/father-and-son-combo"
+          },
+          {
+            "label": "Cotton Dhoti",
+            "href": "/collections/cotton-dhotis"
+          },
+          {
+            "label": "Cotton Shirt",
+            "href": "/collections/formal-shirts-for-men"
+          },
+          {
+            "label": "Just White Shirts",
+            "href": "/collections/just-white-minister-white"
+          },
+          {
+            "label": "Kurta",
+            "href": "/collections/kurtas-for-men"
+          },
+          {
+            "label": "Pure Silk Dhoti",
+            "href": "/collections/silk-dhoti-and-set"
+          },
+          {
+            "label": "Pure Silk Shirts",
+            "href": "/collections/pure-silk-shirts"
+          },
+          {
+            "label": "Physical Gift Cards",
+            "href": "/products/pothys-physical-gift-card"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Half Sarees",
+    "href": "/collections/half-sarees",
+    "groups": [
+      {
+        "title": "Shop Half Sarees",
+        "href": "/collections/half-sarees",
+        "links": [
+          {
+            "label": "Art Silk",
+            "href": "/collections/art-silk-half-sarees"
+          },
+          {
+            "label": "Banaras",
+            "href": "/collections/banaras-half-sarees"
+          },
+          {
+            "label": "Cotton",
+            "href": "/collections/cotton-half-sarees"
+          },
+          {
+            "label": "Pure Silk",
+            "href": "/collections/pure-silk-half-sarees"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Women and Girls",
+    "href": "/collections/women",
+    "groups": [
+      {
+        "title": "Shop readymade",
+        "href": "/collections/readymade-sarees",
+        "links": [
+          {
+            "label": "Salwar Suits",
+            "href": "/collections/salwar-suits"
+          },
+          {
+            "label": "Kurtis",
+            "href": "/collections/kurtis"
+          },
+          {
+            "label": "Night Wear",
+            "href": "/collections/night-wear"
+          },
+          {
+            "label": "Readymade Blouse",
+            "href": "/collections/readymade-blouse"
+          },
+          {
+            "label": "Kurtis | Below ₹ 500",
+            "href": "/collections/kurtis-below-500"
+          },
+          {
+            "label": "Kurtis | Below ₹ 1000",
+            "href": "/collections/kurtis-below-1000"
+          }
+        ]
+      },
+      {
+        "title": "Shop material",
+        "href": "/collections/material",
+        "links": [
+          {
+            "label": "Dress Material",
+            "href": "/collections/dress-material"
+          },
+          {
+            "label": "Blouse Material",
+            "href": "/collections/blouse-material"
+          },
+          {
+            "label": "Physical Gift Cards",
+            "href": "/products/pothys-physical-gift-card"
+          },
+          {
+            "label": "Dress Material | Below ₹ 1000",
+            "href": "/collections/dress-material-below-1000"
+          },
+          {
+            "label": "Dress Material | Above ₹ 1000",
+            "href": "/collections/dress-material-above-1000"
+          }
+        ]
+      },
+      {
+        "title": "Shop girls wear",
+        "href": "/collections/girls-ethnic-wear",
+        "links": [
+          {
+            "label": "Art Silk Pavadai Material",
+            "href": "/collections/art-silk-pavadai-material"
+          },
+          {
+            "label": "Navarathna Pavadai Material",
+            "href": "/collections/navarathna-pavadai-material"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "New Arrivals",
+    "href": "/collections/new-arrivals",
+    "groups": []
+  }
+]
